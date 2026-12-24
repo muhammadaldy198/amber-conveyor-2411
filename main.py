@@ -22,7 +22,7 @@ def main():
     if head[:2] != b"\xff\xd8":
         raise SystemExit("entry.jpg is not a JPEG")
     # Dimensions verified at build time: exactly 1024 by 1024, under 1 MiB.
-    # Challenger v3: clean classic secret, ovens on while humans sleep.
+    # Challenger v4: cat in owner's robe running the bakery at midnight.
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
     dst = os.path.join(out_dir, "entry.png")
